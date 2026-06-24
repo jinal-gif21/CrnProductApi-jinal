@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace CRNProductApi.Application.DTOs
+{
+    public class CreateProductRequest
+    {
+        public string ProductName { get; set; } = string.Empty;
+        public List<CreateItemRequest> Items { get; set; } = new();
+    }
+    public class CreateItemRequest
+    {
+        public int Quantity { get; set; }
+    }
+}
